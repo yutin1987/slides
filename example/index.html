@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Example Slides</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css" id="theme" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/highlight/monokai.css" />
+    <link rel="stylesheet" href="assets/custom.css" />
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section>
+          <h1>Example Slides</h1>
+          <p>Reveal.js + GitHub Pages</p>
+        </section>
+
+        <section>
+          <h2>第一張投影片</h2>
+          <p>用 <code>←</code> <code>→</code> 切換,按 <code>F</code> 全螢幕,按 <code>S</code> 開啟講者備忘錄。</p>
+        </section>
+
+        <section>
+          <section>
+            <h2>垂直群組</h2>
+            <p>按 <code>↓</code> 進入子投影片。</p>
+          </section>
+          <section>
+            <h3>子投影片</h3>
+            <p>按 <code>↑</code> 回上一層。</p>
+          </section>
+        </section>
+
+        <section>
+          <h2>程式碼範例</h2>
+          <pre><code class="language-ts" data-trim data-line-numbers>
+            export function greet(name: string): string {
+              return `Hello, ${name}!`;
+            }
+          </code></pre>
+        </section>
+
+        <section>
+          <h2>Fragment 漸進顯示</h2>
+          <ul>
+            <li class="fragment">第一點</li>
+            <li class="fragment">第二點</li>
+            <li class="fragment">第三點</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>結束</h2>
+          <p>Thank you!</p>
+        </section>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/highlight/highlight.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/markdown/markdown.js"></script>
+    <script>
+      Reveal.initialize({
+        hash: true,
+        slideNumber: 'c/t',
+        plugins: [RevealHighlight, RevealNotes, RevealMarkdown],
+      });
+    </script>
+  </body>
+</html>

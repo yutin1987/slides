@@ -1,0 +1,7 @@
+/* Per-deck overrides. Keep this file even if empty so the <link> in index.html doesn't 404. */
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  text-transform: none;
+}
