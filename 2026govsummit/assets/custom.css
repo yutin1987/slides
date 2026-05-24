@@ -1,0 +1,540 @@
+/* Per-deck overrides for 2026govsummit. */
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+.reveal .subtitle {
+  color: #aaa;
+  font-style: italic;
+  margin-top: -0.5em;
+}
+
+.reveal section p,
+.reveal section li {
+  line-height: 1.6;
+}
+
+/* 結尾頁強調 */
+.reveal h1 {
+  font-weight: 700;
+}
+
+/* 戰爭死亡率對照表 */
+.reveal table.war-stats {
+  margin: 0.5em auto;
+  font-size: 0.85em;
+  border-collapse: collapse;
+}
+
+.reveal table.war-stats th,
+.reveal table.war-stats td {
+  padding: 0.5em 1.2em;
+  border-bottom: 1px solid #444;
+  text-align: center;
+}
+
+.reveal table.war-stats th {
+  color: #ffd700;
+  border-bottom: 2px solid #ffd700;
+}
+
+.reveal table.war-stats small {
+  color: #888;
+  font-size: 0.7em;
+}
+
+.reveal table.war-stats .rate-high  { color: #ff5252; font-weight: 700; }
+.reveal table.war-stats .rate-mid   { color: #ff9800; font-weight: 700; }
+.reveal table.war-stats .rate-low   { color: #ffc107; font-weight: 700; }
+.reveal table.war-stats .rate-vlow  { color: #4caf50; font-weight: 700; }
+
+.reveal table.war-stats tr.highlight-row td {
+  background: rgba(76, 175, 80, 0.12);
+}
+
+/* ───── 戰爭 & 救護 視覺藝術標題 ───── */
+.reveal .title-war-rescue .hero-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4em;
+  font-family: 'Noto Serif TC', 'Songti TC', '宋體', serif;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: 0.05em;
+}
+
+.reveal .title-war-rescue .war {
+  font-size: 5em;
+  background: linear-gradient(180deg, #ff3838 0%, #8b0000 70%, #2a0000 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow:
+    0 0 30px rgba(255, 0, 0, 0.45),
+    0 0 60px rgba(139, 0, 0, 0.3);
+  transform: skewX(-4deg);
+  filter: drop-shadow(2px 4px 0 rgba(0, 0, 0, 0.6));
+}
+
+.reveal .title-war-rescue .amp {
+  font-size: 2.2em;
+  color: #555;
+  font-style: italic;
+  font-weight: 300;
+  margin: 0 0.1em;
+  opacity: 0.7;
+}
+
+.reveal .title-war-rescue .rescue {
+  font-size: 5em;
+  background: linear-gradient(180deg, #ffffff 0%, #b8e0ff 60%, #4fc3f7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow:
+    0 0 30px rgba(79, 195, 247, 0.5),
+    0 0 60px rgba(79, 195, 247, 0.25);
+  filter: drop-shadow(2px 4px 0 rgba(0, 0, 0, 0.6));
+}
+
+/* 細微的動態 — 讓兩側標題像在「呼吸」 */
+@keyframes pulse-war {
+  0%, 100% { text-shadow: 0 0 30px rgba(255, 0, 0, 0.45), 0 0 60px rgba(139, 0, 0, 0.3); }
+  50%      { text-shadow: 0 0 45px rgba(255, 0, 0, 0.7),  0 0 90px rgba(139, 0, 0, 0.5); }
+}
+@keyframes pulse-rescue {
+  0%, 100% { text-shadow: 0 0 30px rgba(79, 195, 247, 0.5), 0 0 60px rgba(79, 195, 247, 0.25); }
+  50%      { text-shadow: 0 0 50px rgba(79, 195, 247, 0.8), 0 0 100px rgba(79, 195, 247, 0.45); }
+}
+.reveal .title-war-rescue .war    { animation: pulse-war 3.5s ease-in-out infinite; }
+.reveal .title-war-rescue .rescue { animation: pulse-rescue 3.5s ease-in-out infinite; }
+
+/* ───── 畫重點:螢光筆樣式 ───── */
+.reveal .hl {
+  background: linear-gradient(transparent 55%, rgba(255, 235, 59, 0.75) 55%);
+  padding: 0 0.15em;
+  font-weight: 700;
+  color: #fff;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* 比較強的重點:橘紅色螢光筆 */
+.reveal .hl.hl-strong {
+  background: linear-gradient(transparent 55%, rgba(255, 87, 34, 0.85) 55%);
+  color: #fff;
+}
+
+/* ───── 烏克蘭數據圖表 ───── */
+.reveal .ua-charts h3 {
+  font-size: 1.2em;
+  margin: 0 0 0.5em;
+}
+
+.reveal .chart-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1em;
+  align-items: stretch;
+}
+
+.reveal .chart-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 0.6em 0.8em 0.7em;
+  display: flex;
+  flex-direction: column;
+}
+
+.reveal .chart-box h4 {
+  font-size: 0.6em;
+  color: #ffd700;
+  margin: 0 0 0.4em;
+  text-align: center;
+  letter-spacing: 0.04em;
+}
+
+.reveal .chart-box canvas {
+  width: 100% !important;
+  height: 240px !important;
+}
+
+.reveal .chart-box .source {
+  font-size: 0.32em;
+  color: #888;
+  margin-top: auto;
+  padding-top: 0.6em;
+  text-align: left;
+  line-height: 1.4;
+}
+
+.reveal .chart-box .source a {
+  color: #4fc3f7;
+  text-decoration: underline;
+}
+
+/* 後送時間 2-bar 比較圖 */
+.reveal .evac-compare {
+  padding: 0.3em 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+}
+
+.reveal .evac-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  margin-bottom: 0.7em;
+}
+
+.reveal .evac-label {
+  width: 90px;
+  flex-shrink: 0;
+  font-size: 0.5em;
+  text-align: right;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.reveal .evac-label small {
+  color: #888;
+  font-size: 0.85em;
+}
+
+.reveal .evac-bar-wrap {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+  overflow: hidden;
+  height: 32px;
+  position: relative;
+}
+
+.reveal .evac-bar {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 0.6em;
+  border-radius: 4px;
+  transition: width 0.6s ease;
+}
+
+.reveal .evac-bar-vn {
+  background: linear-gradient(90deg, #2e7d32, #4caf50);
+}
+
+.reveal .evac-bar-ua {
+  background: linear-gradient(90deg, #b71c1c, #ff5252);
+  box-shadow: 0 0 14px rgba(255, 82, 82, 0.4);
+}
+
+.reveal .evac-val {
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.5em;
+  white-space: nowrap;
+}
+
+.reveal .evac-multiplier {
+  margin-top: 0.4em;
+  text-align: center;
+  font-size: 0.7em;
+  color: #ffd700;
+  letter-spacing: 0.05em;
+}
+
+.reveal .evac-multiplier strong {
+  font-size: 1.8em;
+  color: #ff5252;
+  text-shadow: 0 0 14px rgba(255, 82, 82, 0.5);
+  margin: 0 0.1em;
+  font-weight: 800;
+}
+
+/* ───── 台灣島形 inline 圖示 (代替「家」字) ───── */
+.reveal .taiwan-inline {
+  display: inline-block;
+  vertical-align: -0.45em;
+  margin: 0 0.2em;
+  line-height: 0;
+}
+
+.reveal .taiwan-inline svg {
+  width: 1.5em;
+  height: 2.8em;
+  color: #fff;
+  vertical-align: middle;
+  display: inline-block;
+}
+
+/* ───── 中央山脈 slide ───── */
+.reveal .mountain-slide {
+  background:
+    linear-gradient(180deg, transparent 55%, rgba(76, 175, 80, 0.08) 100%),
+    #0a0a0a;
+}
+
+.reveal .mountain-slide .mountain-line-1 {
+  font-size: 1.3em;
+  color: #ccc;
+  margin-bottom: 0.6em;
+}
+
+/* 颱風 inline 圖示 — 緩緩旋轉,呼應「無法避免的天災」 */
+.reveal .typhoon-inline {
+  display: inline-block;
+  vertical-align: -0.2em;
+  margin: 0 0.2em;
+  line-height: 0;
+  position: relative;
+}
+
+.reveal .typhoon-inline svg,
+.reveal .typhoon-inline .typhoon-svg {
+  width: 1.4em;
+  height: 1.4em;
+  display: inline-block;
+  filter: drop-shadow(0 0 12px rgba(0, 173, 255, 0.55));
+  animation: typhoon-spin 6s linear infinite;
+}
+
+/* 放大 3 倍版本,中央放圖片 */
+.reveal .typhoon-inline.typhoon-big {
+  width: 4.2em;
+  height: 4.2em;
+  vertical-align: -1.4em;
+}
+
+.reveal .typhoon-inline.typhoon-big .typhoon-svg {
+  width: 4.2em;
+  height: 4.2em;
+}
+
+.reveal .typhoon-inline.typhoon-big .typhoon-center-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 2.6em;
+  height: auto;
+  transform: translate(calc(-50% + 20px), calc(-50% - 20px));
+  object-fit: contain;
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.7));
+  z-index: 2;
+}
+
+@keyframes typhoon-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* ───── 救護人力同心圓 slide ───── */
+.reveal .ems-rings-slide {
+  text-align: center;
+}
+
+.reveal .ems-rings-slide .ems-rings-title {
+  font-size: 1em;
+  color: #ccc;
+  margin: 0 0 0.4em;
+  letter-spacing: 0.08em;
+}
+
+.reveal .ems-rings-slide .ems-rings {
+  width: 500px;
+  max-width: 70vh;
+  height: auto;
+  display: inline-block;
+  filter: drop-shadow(0 4px 18px rgba(0, 0, 0, 0.6));
+}
+
+.reveal .ems-rings-slide .ems-support {
+  width: 900px;
+  max-width: 92vw;
+  height: auto;
+  display: inline-block;
+  filter: drop-shadow(0 4px 18px rgba(0, 0, 0, 0.6));
+}
+
+/* 圓圈內主標籤 */
+.reveal .ems-rings-slide .sup-label {
+  font-family: inherit;
+  font-weight: 800;
+  fill: #fff;
+  letter-spacing: 0.04em;
+  paint-order: stroke fill;
+  stroke: rgba(0, 0, 0, 0.55);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.reveal .ems-rings-slide .sup-label-vol { font-size: 22px; }
+.reveal .ems-rings-slide .sup-label-off { font-size: 22px; }
+.reveal .ems-rings-slide .sup-label-pro { font-size: 22px; font-weight: 900; }
+
+/* 三個 EMT 圖示的顏色 (透過 currentColor 套到 symbol 內的 paths) */
+.reveal .ems-rings-slide .sup-node-vol { color: #fbc02d; }
+.reveal .ems-rings-slide .sup-node-off { color: #ff9800; }
+.reveal .ems-rings-slide .sup-node-pro { color: #e53935; }
+
+/* 圓圈下方副標 */
+.reveal .ems-rings-slide .sup-sub {
+  font-family: inherit;
+  font-size: 14px;
+  fill: #aaa;
+  letter-spacing: 0.06em;
+}
+
+/* 「支援」箭頭文字 */
+.reveal .ems-rings-slide .sup-arrow-label {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  fill: #ffeb3b;
+  letter-spacing: 0.1em;
+}
+
+/* 箭頭虛線流動動畫 — 把虛線往右推 */
+.reveal .ems-rings-slide .sup-line {
+  stroke-dashoffset: 0;
+  animation: sup-flow 1.2s linear infinite;
+}
+
+@keyframes sup-flow {
+  to { stroke-dashoffset: -13; }
+}
+
+/* ───── CTA 結尾 slide ───── */
+.reveal .cta-slide {
+  text-align: center;
+}
+
+.reveal .cta-slide .cta-title {
+  font-size: 1.8em;
+  font-weight: 800;
+  margin: 0 0 0.4em;
+  letter-spacing: 0.05em;
+  background: linear-gradient(180deg, #ffeb3b 0%, #ff5252 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(2px 3px 0 rgba(0, 0, 0, 0.5));
+}
+
+.reveal .cta-slide .cta-image-wrap {
+  position: relative;
+  display: inline-block;
+  width: 78%;
+  max-width: 78%;
+}
+
+.reveal .cta-slide .cta-image {
+  display: block;
+  width: 100%;
+  max-height: 60vh;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 18px rgba(0, 0, 0, 0.7));
+}
+
+.reveal .cta-slide .cta-qr {
+  position: absolute;
+  right: 1.2em;
+  bottom: 1em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #fff;
+  padding: 0.5em 0.5em 0.35em;
+  border-radius: 8px;
+  box-shadow:
+    0 6px 22px rgba(0, 0, 0, 0.55),
+    0 2px 6px rgba(0, 0, 0, 0.4);
+  transform: rotate(-3deg);
+  transform-origin: bottom right;
+  z-index: 3;
+}
+
+.reveal .cta-slide .cta-qr-img {
+  display: block;
+  width: 110px;
+  height: 110px;
+  image-rendering: pixelated;
+}
+
+.reveal .cta-slide .cta-qr-label {
+  margin: 0.3em 0 0;
+  font-size: 0.45em;
+  color: #333;
+  letter-spacing: 0.05em;
+}
+
+.reveal .cta-slide .cta-sub {
+  margin-top: 0.6em;
+  font-size: 0.9em;
+  color: #aaa;
+  letter-spacing: 0.1em;
+}
+
+.reveal .mountain-slide .mountain-line-2 {
+  font-size: 1.5em;
+  color: #fff;
+}
+
+.reveal .mountain-slide .mountain-word {
+  display: inline-block;
+  font-weight: 800;
+  font-size: 1.4em;
+  letter-spacing: 0.08em;
+  background: linear-gradient(180deg, #a5d6a7 0%, #4caf50 50%, #1b5e20 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow:
+    0 0 24px rgba(76, 175, 80, 0.55),
+    0 0 60px rgba(76, 175, 80, 0.3);
+  filter: drop-shadow(2px 4px 0 rgba(0, 0, 0, 0.5));
+  padding: 0 0.05em;
+}
+
+/* ───── EMT 召喚 slide ───── */
+.reveal .emt-call {
+  text-align: center;
+}
+
+.reveal .emt-call .emt-line-1 {
+  font-size: 0.9em;
+  color: #ccc;
+  margin: 0 0 0.2em;
+}
+
+.reveal .emt-call .emt-line-2 {
+  margin: 0 0 0.5em;
+}
+
+.reveal .emt-call .emt-word {
+  display: inline-block;
+  font-weight: 900;
+  font-size: 2em;
+  letter-spacing: 0.04em;
+  background: linear-gradient(180deg, #ffeb3b 0%, #ff9800 60%, #e65100 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow:
+    0 0 22px rgba(255, 152, 0, 0.55),
+    0 0 55px rgba(255, 87, 34, 0.3);
+  filter: drop-shadow(2px 3px 0 rgba(0, 0, 0, 0.5));
+}
+
+.reveal .emt-call .emt-line-3 {
+  font-size: 0.95em;
+  color: #fff;
+  margin: 0;
+}
